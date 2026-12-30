@@ -1,0 +1,12 @@
+streamlit>=1.40
+pandas
+numpy
+requests
+yfinance
+networkx
+plotly
+pytesseract
+pillow
+pdfplumber
+python-docx
+faster-whisper
